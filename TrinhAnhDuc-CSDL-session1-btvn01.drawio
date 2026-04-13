@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="2" value="AUTHORS&#xa;----------------&#xa;author_id (PK)&#xa;name&#xa;birth_year&#xa;biography" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="200" width="200" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="3" value="BOOKS&#xa;----------------&#xa;book_id (PK)&#xa;title&#xa;publish_year" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="200" width="200" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" value="BOOK_AUTHOR&#xa;----------------&#xa;book_id (FK)&#xa;author_id (FK)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="400" width="220" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
